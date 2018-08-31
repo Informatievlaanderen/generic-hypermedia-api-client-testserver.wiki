@@ -1,4 +1,4 @@
-Bereikbaar op: **/api**
+Bereikbaar op: **/api**.
 Volgende data wordt weergegeven:
 ```typescript
 {
