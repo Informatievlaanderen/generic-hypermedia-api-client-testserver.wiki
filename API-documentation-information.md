@@ -1,4 +1,4 @@
-Bereikbaar op: **/api/documentation**.                                       Volgende data wordt weergegeven:
+Bereikbaar op: **/api/documentation**.                           Volgende data wordt weergegeven:
 ```
 {
         "@context": [
