@@ -1,8 +1,8 @@
 Bereikbaar op:
-* /api/crud/1
-* /api/crud/2
-* /api/crud/3
-* /api/crud/4
+* **/api/crud/1**
+* **/api/crud/2**
+* **/api/crud/3**
+* **/api/crud/4**
 
 Afhankelijk van de URL worden verschillende data weergegeven. Het verschil tussen de URLs zijn de toegelaten operaties. De data die worden teruggegeven van _/api/crud/1 zijn:
 ```
