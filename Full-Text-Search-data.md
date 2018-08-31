@@ -1,4 +1,4 @@
-Bereikbaar op: **/api/fullTextSearch**. Volgende data worden weergegeven:
+Bereikbaar op: **/api/fullTextSearch**. Volgende data worden teruggegeven:
 ```
 {
         "@context": "http://www.w3.org/ns/hydra/context.jsonld",
