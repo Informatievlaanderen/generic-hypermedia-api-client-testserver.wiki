@@ -4,7 +4,7 @@ Bereikbaar op:
 * /api/crud/3
 * /api/crud/4
 
-Afhankelijk van de URL worden verschillende data weergegeven. Het verschil tussen de URLs zijn de toegelaten operaties. De data die wordt weergegeven van _/api/crud/1 zijn:
+Afhankelijk van de URL worden verschillende data weergegeven. Het verschil tussen de URLs zijn de toegelaten operaties. De data die worden teruggegeven van _/api/crud/1 zijn:
 ```
 {
         "@context": [
