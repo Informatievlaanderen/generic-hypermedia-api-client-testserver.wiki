@@ -19,6 +19,10 @@ De talen die door de server ondersteund worden zijn de volgende:
 * en-US
 * fr-CA
 * de
+
+
+
+
 Indien door de client een taal gevraagd wordt die niet ondersteund wordt, dan zal de server een error met statuscode `400` genereren.
 
 Als de client meerdere talen meestuurd, dan worden de talen eerst geordend volgens prioriteit. Daarna wordt gekeken welke taal met een zo hoog mogelijke prioriteit ondersteund wordt door de server. Deze taal wordt in de `Content-Language` header van de response meegestuurd, alsook de data (zie hierboven).
