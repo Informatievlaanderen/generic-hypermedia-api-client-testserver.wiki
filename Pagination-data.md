@@ -1,4 +1,4 @@
-Bereikbaar op: **/api/pagination**. Volgende data wordt weergegeven: 
+Bereikbaar op: **/api/pagination**. Volgende data worden weergegeven: 
 ```
 {
         "@context": "http://www.w3.org/ns/hydra/context.jsonld",
