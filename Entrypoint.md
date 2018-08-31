@@ -1,5 +1,5 @@
 Bereikbaar op: **/api**.                                         
-Volgende data wordt weergegeven:
+Volgende data worden teruggegeven:
 ```typescript
 {
         "@context": [
