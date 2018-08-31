@@ -1,4 +1,5 @@
-**/api** is het entrypoint van de testserver en volgende data wordt weergegeven:
+Bereikbaar op: **/api**
+Volgende data wordt weergegeven:
 ```typescript
 {
         "@context": [
