@@ -2,7 +2,7 @@ Bereikbaar op: **/api/versioning**. De client is verplicht om een datetime mee t
 
 Indien het gaat om _temporele_ versionering, dan wordt een `Memento-Datetime` header meegestuurd in de response, samen met een `Link` header, die volgende waarde bevat: `<baseURI/api/temporalVersioning>; rel=timegate`.
 
-Volgende data worden weergegeven bij _temporele_ versionering:
+Volgende data worden teruggegeven bij _temporele_ versionering:
 ```
 {
         "@context": {
@@ -35,7 +35,7 @@ Volgende data worden weergegeven bij _temporele_ versionering:
 ```
 Indien het gaat om _atemporele_ versionering wordt enkel een `Link` header meegestuurd in de response, met volgende waarde: `<baseURI/api/atemporalVersioning>; rel=alternate`.
 
-Volgende data worden weergegeven bij _atemporele_ versionering (JSON):
+Volgende data worden teruggegeven bij _atemporele_ versionering (JSON):
 ```
 {
         'Oudere versie' : 'Dit is een oudere versie van /api/temporalVersioning'
