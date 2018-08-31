@@ -1,4 +1,4 @@
-Bereikbaar op: **/api/language**. Volgende data worden weergegeven:
+Bereikbaar op: **/api/language**. Volgende data worden teruggegeven:
 ```
 {
         "@context": {
